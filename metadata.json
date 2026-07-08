@@ -1,0 +1,6 @@
+{
+  "name": "Analyseur Bio-informatique",
+  "description": "Outil d'analyse bio-informatique de séquences nucléiques et protéiques autonome, performant et élégant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
